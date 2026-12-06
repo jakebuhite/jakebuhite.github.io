@@ -52,7 +52,7 @@ const Experience: React.FC = () => {
       position: "CIS Department Tutor",
       company: "Saint Vincent College",
       date: "Nov. 2021 - May 2024",
-      location: "Hoboken, NJ",
+      location: "Latrobe, PA",
       tasks: [
         "Evaluated the needs and weaknesses of each student.",
         "Explained the fundamentals of C++ and concepts such as object-oriented design.",
